@@ -4,9 +4,9 @@
   "providers": [
     {
       "id": "youtube",
-      "version": 2,
+      "version": 3,
       "file": "youtube.js",
-      "sha256": "ce2bfe4a1aeb5bdd9d6b0140b3ecf5b27bee6e05f1e82eead1c4be32e6e1f599"
+      "sha256": "a764a7a840308fd07adcbe0cb96c8b906d8bc4558fce259947cb514bf70b80c3"
     },
     {
       "id": "x",
@@ -34,9 +34,9 @@
     },
     {
       "id": "soundcloud",
-      "version": 1,
+      "version": 2,
       "file": "soundcloud.js",
-      "sha256": "9320757f94a4ad6e68c37ca444547b3d999534c97e91311f6cd61d3ab42f3c33"
+      "sha256": "987149fac10a466a2d82f5c86b2f0b1b99d2c4b92692d7b532f28d116554b092"
     },
     {
       "id": "vimeo",

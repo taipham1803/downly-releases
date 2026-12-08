@@ -4,7 +4,7 @@
 // resort for short files. The client list is data so it can be changed remotely.
 provider({
   id: "youtube",
-  version: 2,
+  version: 3,
   hosts: ["youtube.com", "m.youtube.com", "youtu.be", "youtube-nocookie.com"],
 
   config: {
@@ -81,6 +81,8 @@ provider({
       }
       var duration = details ? parseInt(details.lengthSeconds, 10) : 0;
       var finish = function (formats) {
+        // Without an HLS stream YouTube only hands out direct links that stop after ~5 MB.
+        if (!formats.length) throw new Error("YouTube doesn't offer a downloadable stream for this video right now. Short clips and most newer videos still work.");
         var thumbs = details && details.thumbnail && details.thumbnail.thumbnails;
         return {
           title: details ? details.title : ctx.page.title,
@@ -93,8 +95,8 @@ provider({
       if (hls) {
         return fetch(hls).then(function (r) { return r.text(); }).then(function (text) {
           var formats = self.fromHLS(text, hls, duration);
-          return finish(formats.length ? formats : self.fromProgressive(progressive));
-        }).catch(function () { return finish(self.fromProgressive(progressive)); });
+          return formats.length ? formats : self.fromProgressive(progressive);
+        }, function () { return self.fromProgressive(progressive); }).then(finish);
       }
       return finish(self.fromProgressive(progressive));
     });
