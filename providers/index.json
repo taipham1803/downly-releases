@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "disabled": [],
+  "providers": [
+    {
+      "id": "youtube",
+      "version": 1,
+      "file": "youtube.js",
+      "sha256": "419ff8c3e10291d24cdbec31aee079baa3f2a6f1d2dcca2e9a8121e73fb48c49"
+    },
+    {
+      "id": "x",
+      "version": 1,
+      "file": "x.js",
+      "sha256": "2258b894c5755ab3cec41c3b1f86c3bb528631b1cf1b1449fdb5da4b6a1fda15"
+    },
+    {
+      "id": "facebook",
+      "version": 1,
+      "file": "facebook.js",
+      "sha256": "2f2989731a0dbc73e2bb0917e1d752ebd1cf4946340f4cce5933bb81d959bff7"
+    },
+    {
+      "id": "instagram",
+      "version": 1,
+      "file": "instagram.js",
+      "sha256": "17336c06d66ae45155c68234adc91b146c0458325600a33fd4c720878dd961f1"
+    },
+    {
+      "id": "tiktok",
+      "version": 1,
+      "file": "tiktok.js",
+      "sha256": "4dc7ef777540df076283d3853c103e40087d245bdd8dec6a4981b612126e4a13"
+    },
+    {
+      "id": "soundcloud",
+      "version": 1,
+      "file": "soundcloud.js",
+      "sha256": "9320757f94a4ad6e68c37ca444547b3d999534c97e91311f6cd61d3ab42f3c33"
+    },
+    {
+      "id": "vimeo",
+      "version": 1,
+      "file": "vimeo.js",
+      "sha256": "a45467fef68ee41efdfc11543b05e867fc812b7c7fa9b7de02d73552083adf38"
+    },
+    {
+      "id": "reddit",
+      "version": 1,
+      "file": "reddit.js",
+      "sha256": "e172e9815da00afb3b7860028e8f0fbc20bb7ae1306c1e89c453f91d83dffd2b"
+    },
+    {
+      "id": "generic",
+      "version": 1,
+      "file": "generic.js",
+      "sha256": "8a3cf218f0e3aed297def7fb1eaa7f48e6e0697763b8120066d6a4f27e6b1317"
+    }
+  ]
+}
