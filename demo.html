@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>A Week on the Northern Coast — Northlight Journal</title>
+  <meta property="og:title" content="A Week on the Northern Coast">
+  <meta property="og:image" content="demo/photo-1.jpg">
+  <meta name="description" content="Downly demo page: sample photos, a video, audio and a PDF to try the Safari extension.">
+  <style>
+    :root { color-scheme: light; }
+    body { margin: 0; font: 17px/1.6 Georgia, "Iowan Old Style", serif; color: #1d1b22; background: #fbf8f3; }
+    header { padding: 18px 20px 6px; font: 600 13px/1 -apple-system, sans-serif; letter-spacing: .16em; text-transform: uppercase; color: #9a6b4f; }
+    main { max-width: 720px; margin: 0 auto; padding: 0 20px 60px; }
+    h1 { font-size: 34px; line-height: 1.12; margin: 10px 0 8px; letter-spacing: -.01em; }
+    .by { font: 14px -apple-system, sans-serif; color: #7c7684; margin-bottom: 18px; }
+    video, img { width: 100%; display: block; border-radius: 14px; }
+    figure { margin: 18px 0; }
+    figcaption { font: 13px -apple-system, sans-serif; color: #8a8492; margin-top: 6px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 18px 0; }
+    .grid img { aspect-ratio: 1; object-fit: cover; border-radius: 10px; }
+    .card { display: flex; align-items: center; gap: 14px; padding: 14px; border-radius: 14px; background: #fff; box-shadow: 0 1px 6px rgba(0,0,0,.06); margin: 14px 0; font-family: -apple-system, sans-serif; }
+    .card b { display: block; font-size: 15px; } .card small { color: #8a8492; }
+    .card a { margin-left: auto; color: #6d5ef5; font-weight: 600; text-decoration: none; font-size: 15px; }
+    audio { width: 100%; margin-top: 8px; }
+    .note { font: 13px -apple-system, sans-serif; color: #8a8492; border-top: 1px solid #e8e2d9; padding-top: 16px; margin-top: 30px; }
+  </style>
+</head>
+<body>
+  <header>Northlight Journal</header>
+  <main>
+    <h1>A Week on the Northern Coast</h1>
+    <p class="by">By Mira Holt · 6 min read</p>
+
+    <figure>
+      <video src="demo/sunrise.mp4" poster="demo/photo-1.jpg" controls playsinline muted loop width="1280" height="720"></video>
+      <figcaption>Sunrise over the bay, day one.</figcaption>
+    </figure>
+
+    <p>We left the harbor before dawn and followed the cliff path north. By the time the light came up over the water, the whole coast had turned the color of apricots.</p>
+
+    <div class="grid">
+      <img src="demo/photo-2.jpg" alt="Alpine Lake" width="1600" height="1200">
+      <img src="demo/photo-7.jpg" alt="Glacier Bay" width="1600" height="1200">
+      <img src="demo/photo-3.jpg" alt="Night Coast" width="1600" height="1200">
+      <img src="demo/photo-4.jpg" alt="Lavender Hills" width="1600" height="1200">
+    </div>
+
+    <p>The second day took us inland, through lavender hills and a forest so quiet you could hear the fog moving.</p>
+
+    <figure><img src="demo/photo-5.jpg" alt="Forest Morning" width="1600" height="1200"><figcaption>Forest morning near the trailhead.</figcaption></figure>
+
+    <div class="card">
+      <span style="font-size:28px">🎧</span>
+      <div><b>Shoreline Ambience</b><small>Recorded at the bay · 0:24</small></div>
+    </div>
+    <audio src="demo/shoreline-ambience.m4a" controls></audio>
+
+    <div class="grid">
+      <img src="demo/photo-6.jpg" alt="Desert Dunes" width="1600" height="1200">
+      <img src="demo/photo-8.jpg" alt="Pink Ridge" width="1600" height="1200">
+    </div>
+
+    <div class="card">
+      <span style="font-size:28px">📄</span>
+      <div><b>Trail Guide</b><small>PDF · 3 days, 26 km</small></div>
+      <a href="demo/trail-guide.pdf">Open</a>
+    </div>
+
+    <p class="note">This is a demo page for <a href="./">Downly</a>. All photos, video, audio and the PDF here are made for the demo and free to download.</p>
+  </main>
+</body>
+</html>
