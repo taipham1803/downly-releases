@@ -14,7 +14,8 @@
     main { max-width: 720px; margin: 0 auto; padding: 0 20px 60px; }
     h1 { font-size: 34px; line-height: 1.12; margin: 10px 0 8px; letter-spacing: -.01em; }
     .by { font: 14px -apple-system, sans-serif; color: #7c7684; margin-bottom: 18px; }
-    video, img { width: 100%; display: block; border-radius: 14px; }
+    video, img { width: 100%; height: auto; display: block; border-radius: 14px; }
+    video { aspect-ratio: 16 / 9; object-fit: cover; background: #e9dfd2; }
     figure { margin: 18px 0; }
     figcaption { font: 13px -apple-system, sans-serif; color: #8a8492; margin-top: 6px; }
     .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 18px 0; }
@@ -39,7 +40,7 @@
 
     <p>We left the harbor before dawn and followed the cliff path north. By the time the light came up over the water, the whole coast had turned the color of apricots.</p>
 
-    <div class="grid">
+    <div class="grid" id="photos">
       <img src="demo/photo-2.jpg" alt="Alpine Lake" width="1600" height="1200">
       <img src="demo/photo-7.jpg" alt="Glacier Bay" width="1600" height="1200">
       <img src="demo/photo-3.jpg" alt="Night Coast" width="1600" height="1200">
