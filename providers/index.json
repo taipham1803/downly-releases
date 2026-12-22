@@ -4,9 +4,9 @@
   "providers": [
     {
       "id": "youtube",
-      "version": 3,
+      "version": 4,
       "file": "youtube.js",
-      "sha256": "a764a7a840308fd07adcbe0cb96c8b906d8bc4558fce259947cb514bf70b80c3"
+      "sha256": "32b6a1aab97be0522e2ab73ed7f7becbe6de3e0dc7726021393c8a834bd59cd4"
     },
     {
       "id": "x",
