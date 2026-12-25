@@ -46,9 +46,9 @@
     },
     {
       "id": "reddit",
-      "version": 1,
+      "version": 2,
       "file": "reddit.js",
-      "sha256": "e172e9815da00afb3b7860028e8f0fbc20bb7ae1306c1e89c453f91d83dffd2b"
+      "sha256": "74d92833df3045fd8ba8469591f63638b7b7a79c442715c865d753e32f16056a"
     },
     {
       "id": "generic",
